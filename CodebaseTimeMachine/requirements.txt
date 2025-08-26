@@ -1,0 +1,13 @@
+openai>=1.0.0
+pydriller>=2.7
+gitpython>=3.1
+python-dotenv>=1.0
+streamlit>=1.35
+plotly>=5.20
+pyvis>=0.3.2
+rich>=13.7
+tenacity>=8.2
+lizard>=1.17
+numpy>=1.26
+pandas>=2.0.0
+# Optional: faiss-cpu>=1.8.0

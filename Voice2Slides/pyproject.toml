@@ -1,0 +1,22 @@
+[project]
+name = "voice-to-slide-deck"
+version = "0.1.0"
+description = "Voice to slide deck generator (Streamlit + OpenAI + Reveal.js)"
+requires-python = ">=3.12"
+dependencies = [
+  "python-dotenv>=1.0",
+  "streamlit>=1.36",
+  "openai>=1.30",
+  "chromadb>=0.4.0",
+  "pydantic>=2.7",
+  "jinja2>=3.1",
+  # "pydub>=0.25",  # Removed due to dependency issues, using ffmpeg directly
+  "ffmpeg-python>=0.2",
+  "playwright>=1.44",
+  "typing-extensions>=4.11",
+  # optional (for future browser recording)
+  # "streamlit-webrtc>=0.47",
+]
+
+[tool.uv]
+# make uv treat this as a project

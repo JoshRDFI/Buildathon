@@ -1,0 +1,82 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voice2Slides Demo — Voice2Slides</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/black.css" id="theme" />
+  <style>
+    .reveal .slides { font-size: 30px; }
+    .reveal section ul { line-height: 1.4; }
+    .reveal h2 { margin-bottom: 0.5em; }
+    .reveal ul { margin-top: 0.5em; }
+    .reveal .notes { display: none; }
+  </style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+    
+    <section>
+      <h2>Introduction to Voice2Slides</h2>
+      <ul>
+        <li>Transform voice into polished slide decks</li><li>AI-powered transcription and content generation</li><li>Beautiful Reveal.js presentations</li><li>Export to PDF and HTML formats</li>
+      </ul>
+      <aside class="notes">Welcome everyone! Today we'll explore how Voice2Slides can revolutionize your presentation workflow by converting spoken content into professional slide decks.</aside>
+    </section>
+    
+    <section>
+      <h2>Key Features</h2>
+      <ul>
+        <li>🎤 Audio input (WAV, MP3, M4A, WEBM)</li><li>🎯 OpenAI transcription with high accuracy</li><li>🤖 AI-generated slide content and structure</li><li>🎨 Multiple Reveal.js themes</li><li>📄 PDF export with Playwright</li>
+      </ul>
+      <aside class="notes">Voice2Slides offers a comprehensive solution for creating presentations from audio. The AI understands context and creates relevant, well-structured slides.</aside>
+    </section>
+    
+    <section>
+      <h2>Technical Architecture</h2>
+      <ul>
+        <li>Streamlit web interface</li><li>OpenAI API integration</li><li>MongoDB Atlas for storage</li><li>Vector embeddings for search</li><li>FFmpeg for audio processing</li>
+      </ul>
+      <aside class="notes">The application is built with modern technologies, ensuring scalability and reliability. Vector search enables finding similar content across presentations.</aside>
+    </section>
+    
+    <section>
+      <h2>Workflow</h2>
+      <ul>
+        <li>1. Upload or record audio</li><li>2. AI transcribes to text</li><li>3. Review and edit transcript</li><li>4. Generate slide deck</li><li>5. Preview and export</li>
+      </ul>
+      <aside class="notes">The workflow is designed to be intuitive and efficient. Users can review and edit the transcript before generating slides, ensuring quality control.</aside>
+    </section>
+    
+    <section>
+      <h2>Benefits</h2>
+      <ul>
+        <li>Save hours of manual work</li><li>Consistent presentation quality</li><li>Speaker notes included</li><li>Professional formatting</li><li>Easy sharing and collaboration</li>
+      </ul>
+      <aside class="notes">Voice2Slides significantly reduces the time and effort required to create professional presentations while maintaining high quality standards.</aside>
+    </section>
+    
+    <section>
+      <h2>Get Started Today</h2>
+      <ul>
+        <li>Set up your OpenAI API key</li><li>Install dependencies with uv</li><li>Run the Streamlit application</li><li>Upload your first audio file</li><li>Experience the magic!</li>
+      </ul>
+      <aside class="notes">Getting started is easy! Just follow the setup instructions in the README, and you'll be creating beautiful presentations from voice in no time.</aside>
+    </section>
+    
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+<script>
+  Reveal.initialize({
+    hash: true, 
+    slideNumber: true,
+    transition: 'slide',
+    transitionSpeed: 'default',
+    backgroundTransition: 'fade'
+  });
+</script>
+</body>
+</html>

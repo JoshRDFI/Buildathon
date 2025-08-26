@@ -1,0 +1,55 @@
+API Security is crucial for protecting web services and applications. 
+Modern APIs face various security challenges including unauthorized access, data breaches, and malicious attacks.
+
+Key security measures for APIs include:
+- Authentication and Authorization
+- Rate Limiting
+- Input Validation
+- Encryption (HTTPS/TLS)
+- API Key Management
+
+OAuth 2.0 provides a secure way to handle API authentication by using access tokens instead of sharing credentials. 
+The OAuth 2.0 flow involves multiple parties: the resource owner (user), the client application, the authorization server, and the resource server.
+
+JWT tokens are often used in API security to carry user identity and permissions. 
+They are signed to prevent tampering and can be verified without contacting the authorization server.
+
+API Security Best Practices:
+
+1. Authentication:
+   - Use OAuth 2.0 or API keys for authentication
+   - Implement proper token validation
+   - Use HTTPS for all API communications
+
+2. Authorization:
+   - Implement role-based access control (RBAC)
+   - Validate user permissions for each endpoint
+   - Use principle of least privilege
+
+3. Input Validation:
+   - Validate all input parameters
+   - Sanitize data to prevent injection attacks
+   - Use parameterized queries for database operations
+
+4. Rate Limiting:
+   - Implement rate limiting to prevent abuse
+   - Use different limits for different user types
+   - Monitor and log rate limit violations
+
+5. Logging and Monitoring:
+   - Log all API requests and responses
+   - Monitor for suspicious activity
+   - Set up alerts for security events
+
+6. Error Handling:
+   - Don't expose sensitive information in error messages
+   - Use appropriate HTTP status codes
+   - Implement proper error logging
+
+Common API Security Vulnerabilities:
+- SQL Injection
+- Cross-Site Scripting (XSS)
+- Cross-Site Request Forgery (CSRF)
+- Broken Authentication
+- Sensitive Data Exposure
+- Missing Function Level Access Control

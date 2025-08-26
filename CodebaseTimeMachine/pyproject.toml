@@ -1,0 +1,28 @@
+[project]
+name = "codebase-time-machine"
+version = "0.2.0"
+description = "Navigate any codebase through time with semantic timelines and visual analytics (SQLite + FAISS/NumPy)."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "openai>=1.0.0",
+  "pydriller>=2.7",
+  "gitpython>=3.1",
+  "python-dotenv>=1.0",
+  "streamlit>=1.35",
+  "plotly>=5.20",
+  "pyvis>=0.3.2",
+  "rich>=13.7",
+  "tenacity>=8.2",
+  "lizard>=1.17",
+  "numpy>=1.26"
+  # Optional acceleration on Linux/macOS:
+  # "faiss-cpu>=1.8.0; platform_system != 'Windows'",
+]
+
+[project.scripts]
+ctm-index = "src.index_repo:index_repo"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"

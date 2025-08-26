@@ -1,0 +1,34 @@
+Authentication is the process of verifying the identity of a user or system. 
+It is a fundamental component of security systems and is used to control access to resources.
+
+There are several types of authentication methods:
+1. Password-based authentication
+2. Multi-factor authentication (MFA)
+3. Biometric authentication
+4. Token-based authentication
+
+OAuth 2.0 is a popular authorization framework that enables applications to obtain limited access to user accounts on an HTTP service. 
+It works by delegating user authentication to the service that hosts the user account, and authorizing third-party applications to access the user account.
+
+JWT (JSON Web Tokens) are commonly used in OAuth 2.0 flows to represent claims securely between two parties. 
+They are self-contained and include all necessary information about the user.
+
+The OAuth 2.0 flow typically involves four parties:
+- Resource Owner (the user)
+- Client (the application requesting access)
+- Authorization Server (validates the user and issues tokens)
+- Resource Server (hosts the protected resources)
+
+Common OAuth 2.0 grant types include:
+- Authorization Code Flow (most secure)
+- Implicit Flow (for public clients)
+- Client Credentials Flow (for server-to-server)
+- Resource Owner Password Flow (legacy)
+
+Security best practices for authentication include:
+- Use HTTPS for all communications
+- Implement proper session management
+- Store passwords securely using hashing algorithms
+- Implement rate limiting to prevent brute force attacks
+- Use multi-factor authentication when possible
+- Regularly audit and update security measures
