@@ -20,6 +20,9 @@ Visual memory search system that indexes screenshots with OCR, AI vision, and ve
 ### Voice2Slides
 Transform your voice into polished slide decks with AI. Upload or record audio, get transcriptions, and automatically generate slide presentations with speaker notes. Features audio input, AI transcription, smart deck generation, PDF export, and vector search for slide retrieval.
 
+### InboxTriage  **Finalist Project**
+**Buildathon Finalist** - Intelligent email clustering and triage system that automatically groups emails into actionable clusters with one-click archive functionality. Features 200 synthetic emails across 6 categories, ML-powered clustering using TF-IDF and K-means, smart cluster naming, and a comprehensive Streamlit dashboard. Includes production-ready Gmail API integration code (commented for demo). Transform email chaos into organized, actionable clusters with advanced clustering algorithms and intuitive management tools.
+
 ---
 
 Each project has its own README and setup instructions in its respective directory. Explore them to get started!

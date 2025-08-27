@@ -1,0 +1,41 @@
+[project]
+name = "inbox-triage"
+version = "0.1.0"
+description = "Email clustering and triage assistant (Demo with synthetic data)"
+requires-python = ">=3.12"
+dependencies = [
+    "streamlit>=1.37.0",
+    "pandas>=2.2.2",
+    "scikit-learn>=1.5.1",
+    "plotly>=5.20.0",
+    "numpy>=1.26.0",
+    "python-dotenv>=1.0.1",
+    "faker>=25.0.0",
+    "nltk>=3.8.1",
+    "sentence-transformers>=2.7.0",
+    "sqlite3",
+    # Gmail integration (ready to enable for production)
+    # "google-auth>=2.29.0",
+    # "google-auth-oauthlib>=1.2.0", 
+    # "google-api-python-client>=2.131.0",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "ruff>=0.5.0",
+    "black>=24.4.2",
+    "pytest>=8.3.1",
+    "mypy>=1.10.0"
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.black]
+line-length = 100
+target-version = ["py312"]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"

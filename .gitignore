@@ -1,0 +1,13 @@
+venv
+venv_linux
+__pycache__
+.ruff_cache
+.pytest_cache
+.claude
+.serena
+/examples
+/PRPs
+/artifacts
+.env
+CLAUDE.md
+mcp_setup.md

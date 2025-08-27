@@ -1,0 +1,41 @@
+[project]
+name = "engagement-pulse"
+version = "0.1.0"
+description = "Slack-based sentiment & insights dashboard with synthetic data demo"
+requires-python = ">=3.12"
+dependencies = [
+    "pymongo>=4.8.0",
+    "pydantic>=2.7.0",
+    "openai>=1.40.0",
+    "python-dotenv>=1.0.1",
+    "pandas>=2.2.2",
+    "streamlit>=1.37.0",
+    "plotly>=5.20.0",
+    "apscheduler>=3.10.4",
+    "ruff>=0.5.0",
+    "black>=24.4.2",
+    "pytest>=8.3.1",
+    # Slack integration (ready to enable)
+    # "slack-bolt>=1.18.0",
+    # "slack-sdk>=3.27.0",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "ruff>=0.5.0",
+    "black>=24.4.2", 
+    "pytest>=8.3.1",
+    "mypy>=1.10.0"
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.black]
+line-length = 100
+target-version = ["py312"]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
